@@ -1,6 +1,5 @@
 name: Windows Release Build
 
-#
 on:
   # started from outside the repository: scheduled runs start hours late
   workflow_dispatch:
